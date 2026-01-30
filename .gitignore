@@ -1,0 +1,7 @@
+# DStore 
+.DS_Store
+
+# files generated 
+*.log
+*.tmp
+files/
