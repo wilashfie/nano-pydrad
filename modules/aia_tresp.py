@@ -1,11 +1,6 @@
-import copy, numpy as np
-from sunpy.map import Map
-from astropy.coordinates import SkyCoord
-from astropy.nddata import StdDevUncertainty
+import numpy as np
 	
 def aia_temperature_response(channel):
-
-	import numpy as np
 	#channel = map_in.meta['detector']+map_in.meta['wave_str']
 	refchannels=np.array(['AIA94_THIN', 'AIA131_THIN', 'AIA171_THIN', 'AIA193_THIN', 'AIA211_THIN', 'AIA335_THIN'])
 
